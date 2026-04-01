@@ -1,0 +1,17 @@
+- { name: '🇭🇰 香港1_解锁', type: ss, server: nb115-y-a.51nb88.com, port: 58606, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港2_解锁', type: ss, server: nb115-y-b.51nb88.com, port: 58494, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港3_解锁', type: ss, server: nb115-y-c.51nb88.com, port: 58691, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港4_解锁', type: ss, server: nb115-y-d.51nb88.com, port: 58578, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港5_解锁', type: ss, server: nb115-y-e.51nb88.com, port: 58878, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港6_解锁', type: ss, server: nb115-y-f.51nb88.com, port: 58061, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港7_解锁', type: ss, server: nb115-y-g.51nb88.com, port: 58666, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港8_解锁', type: ss, server: nb115-y-a.51nb88.com, port: 58021, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港9_解锁', type: ss, server: nb115-y-b.51nb88.com, port: 58767, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港10_解锁', type: ss, server: nb115-y-c.51nb88.com, port: 58736, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港11_解锁', type: ss, server: nb115-y-d.51nb88.com, port: 58717, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇭🇰 香港12_解锁', type: ss, server: nb115-y-e.51nb88.com, port: 58543, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇸🇬 新加坡1_解锁', type: ss, server: nb115-y-a.51nb88.com, port: 58166, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇸🇬 新加坡2_解锁', type: ss, server: nb115-y-b.51nb88.com, port: 58886, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇸🇬 新加坡3_解锁', type: ss, server: nb115-y-c.51nb88.com, port: 58326, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇸🇬 新加坡4_解锁', type: ss, server: nb115-y-d.51nb88.com, port: 58179, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
+- { name: '🇸🇬 新加坡5_解锁', type: ss, server: nb115-y-e.51nb88.com, port: 58226, cipher: chacha20-ietf-poly1305, password: d30c511e-be2a-40b0-a990-66f21a2b221f, udp: true }
